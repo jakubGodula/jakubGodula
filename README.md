@@ -1,8 +1,12 @@
 <div align="center">
 
-# Jakub Godula
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Jakub Godula — Hardware Security, Post-Quantum Silicon & Pure-Rust FPGA (RHDL)" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
-**Hardware Security · Post-Quantum Cryptography · Pure-Rust FPGA (RHDL) · Blockchain Security**
+<br/>
 
 [![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![FPGA](https://img.shields.io/badge/FPGA-RHDL%20%7C%20Tang%20Primer%2025K-1f6feb?style=flat-square)](#hardware-security--fpga-100-rust--rhdl)
@@ -18,6 +22,13 @@
 ### What I Build
 
 I design and verify **hardware-isolated cryptographic systems** and **low-level security tooling** — writing synthesizable FPGA circuits in **100% Rust (RHDL)** alongside embedded firmware, smart contract security labs, and programming languages.
+
+```mermaid
+flowchart LR
+  A["Silicon / FPGA\nTang Primer 25K (GW5A)"] --> B["Pure-Rust RHDL Cores\nML-KEM · ML-DSA · Poseidon2\nWireGuard · AES-DOM · RV32IM"]
+  B --> C["Host & Embedded Rust\nno_std · ESP32 · CPA/TVLA\nFault Sweeper · Languages"]
+  C --> D["Web3 Security & UI\nSui Move · Solana PQC\nSvelte · TypeScript"]
+```
 
 #### Hardware Security & FPGA (100% Rust / RHDL)
 - **Post-Quantum Silicon:** ML-KEM-768 (FIPS 203), ML-DSA-65 (FIPS 204), and Keccak-f[1600] / SHAKE256 (FIPS 202) hardware-isolated signers and secure elements targeting Gowin GW5A (Sipeed Tang Primer 25K).
@@ -51,4 +62,14 @@ I design and verify **hardware-isolated cryptographic systems** and **low-level 
 - **Hardware & Systems:** `Rust` · `RHDL` · `no_std` · `FPGA (GW5A / Tang Primer 25K)` · `RISC-V` · `ESP32`
 - **Cryptography:** `ML-KEM-768` · `ML-DSA-65` · `Keccak / SHAKE256` · `Poseidon2` · `WireGuard / Noise` · `AES-128 (DOM)` · `BCH ECC`
 - **Security & Web3:** `Sui Move` · `Solana` · `CPA / TVLA` · `Fault Injection` · `HCL`
-- **Web & Tooling:** `TypeScript` · `Svelte` · `Python`
+- **Web & Tooling:** `Svelte` · `TypeScript` · `Python`
+
+---
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jakubGodula/jakubGodula/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jakubGodula/jakubGodula/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/jakubGodula/jakubGodula/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
