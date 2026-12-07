@@ -9,9 +9,9 @@
 <br/>
 
 [![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![FPGA](https://img.shields.io/badge/FPGA-RHDL%20%7C%20Tang%20Primer%2025K-1f6feb?style=flat-square)](#hardware-security--fpga-100-rust--rhdl)
-[![RISC-V](https://img.shields.io/badge/RISC--V-RV32IM%20%2B%20PMP-238636?style=flat-square)](#hardware-security--fpga-100-rust--rhdl)
-[![Sui Move](https://img.shields.io/badge/Sui-Move-4da2ff?style=flat-square)](#blockchain-security--web3)
+[![FPGA](https://img.shields.io/badge/FPGA-RHDL-1f6feb?style=flat-square)](#hardware-security--fpga-100-rust--rhdl)
+[![RISC-V](https://img.shields.io/badge/RISC--V-RV32IM-238636?style=flat-square&logo=riscv&logoColor=white)](#hardware-security--fpga-100-rust--rhdl)
+[![Sui Move](https://img.shields.io/badge/Sui-Move-4da2ff?style=flat-square&logo=sui&logoColor=white)](#blockchain-security--web3)
 [![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)](#featured-public-projects)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](#featured-public-projects)
 
